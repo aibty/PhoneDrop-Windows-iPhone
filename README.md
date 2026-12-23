@@ -16,7 +16,7 @@ PhoneDrop is a free, open source tool that sends photos, videos and files from a
 ## Install and run on Windows
 
 1. Install [Python](https://www.python.org/downloads/) 3.10 or newer.
-2. [Download PhoneDrop as a ZIP](https://github.com/aibty/PhoneDrop/archive/refs/heads/main.zip) and extract it.
+2. [Download PhoneDrop as a ZIP](https://github.com/aibty/PhoneDrop-Windows-iPhone/archive/refs/heads/main.zip) and extract it.
 3. Double-click `PhoneDrop.pyw`. If Windows Firewall asks, choose **Allow** for the type of network you are on.
 
 ## How to transfer files from PC to iPhone
@@ -73,7 +73,7 @@ Each run creates a new random link, and only someone with that link can see or s
 
 ## Contributing
 
-Bug reports and ideas are welcome in [Issues](https://github.com/aibty/PhoneDrop/issues).
+Bug reports and ideas are welcome in [Issues](https://github.com/aibty/PhoneDrop-Windows-iPhone/issues).
 
 ## License
 
